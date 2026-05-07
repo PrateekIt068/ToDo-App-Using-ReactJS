@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: gilroy;
+  padding: 15px;
+}
+
+.main {
+  border: 2px solid rgb(0, 0, 0);
+  border-radius: 30px;
+  background-color: rgb(228, 228, 228);
+  width: 100%;
+  max-width: 750px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 40px 25px 60px;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.form input {
+  padding: 10px;
+  height: 40px;
+  width: 75%;
+  border: 2px solid blueviolet;
+  border-radius: 20px;
+}
+
+.form button {
+  height: 40px;
+  width: 25%;
+  min-width: 80px;
+  border: 2px solid rgb(8, 181, 8);
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.outerDiv {
+  width: 100%;
+  margin: auto;
+}
+
+.outerDiv ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.outerDiv ul li {
+  min-height: 40px;
+  color: white;
+  text-align: left;
+  padding: 8px 45px 8px 12px;
+  font-size: 20px;
+  margin-bottom: 15px;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.627);
+  border: 2px solid rgb(255, 47, 47);
+  border-radius: 20px;
+  word-break: break-word;
+}
+
+.outerDiv ul li span {
+  width: 25px;
+  height: 25px;
+  border-radius: 10px;
+  border: 2px solid rgb(0, 255, 17);
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.outerDiv ul li span:hover {
+  background-color: greenyellow;
+}
+
+.completeTodo {
+  text-decoration: line-through red;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .main {
+    padding: 25px 15px 40px;
+    border-radius: 20px;
+  }
+
+  .main h1 {
+    font-size: 28px;
+  }
+
+  .form {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+  }
+
+  .outerDiv ul li {
+    font-size: 16px;
+    padding-right: 42px;
+  }
+}
